@@ -1,0 +1,87 @@
+# =========================
+# Java / Spring Boot
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper (keep wrapper properties but ignore jar)
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.conda/
+.env
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# =========================
+# IDEs
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+application-local.yml
+application-local.properties
+**/application-local.yml
+**/application-local.properties
+
+# =========================
+# Logs / temp
+# =========================
+logs/
+*.log
+*.tmp
+*.pid
+
+# =========================
+# Docker overrides
+# =========================
+docker-compose.override.yml
+
+# =========================
+# ML Artifacts (model files)
+# =========================
+artifacts/
+*.joblib
+
+# =========================
+# Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data (avoid committing datasets)
+# =========================
+data/
+datasets/
+**/data/
+**/datasets/
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+

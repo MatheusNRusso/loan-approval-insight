@@ -1,0 +1,6 @@
+gender,married,dependents,education,self_employed,applicant_income,coapplicant_income,loan_amount,loan_amount_term,credit_history,property_area
+Male,Yes,0,Graduate,No,5849,0,128,360,1,Urban
+Female,No,2,Not Graduate,Yes,1800,0,200,240,0,Rural
+Male,Yes,1,Graduate,No,6000,1500,180,360,0,Urban
+Female,Yes,0,Graduate,No,4000,0,110,360,1,Semiurban
+
